@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest an improvement to KnowledgeAtlas and your browser knowledge workflow.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing requests before adding a new one.
+        This issue is public: use non-sensitive URLs and tags in examples.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the workflow or difficulty, not just a proposed feature.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Suggested improvement
+      description: Explain how you would like KnowledgeAtlas to help.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or additional context
+      description: Optional workarounds or examples.

@@ -1,0 +1,27 @@
+name: Support question
+description: Get help with KnowledgeAtlas installation, saved links, topics, or integrations.
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing issues first. This question will be public.
+        Remove secrets, private URLs, sensitive tags, and personal information.
+  - type: input
+    id: environment
+    attributes:
+      label: Version and environment
+      description: Include extension version, browser/version, operating system, and relevant integration details.
+  - type: textarea
+    id: question
+    attributes:
+      label: How can we help?
+      description: Describe what you are trying to do and where you are stuck.
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried?
+      description: Include any error messages or non-sensitive examples.

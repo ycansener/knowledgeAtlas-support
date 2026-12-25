@@ -1,0 +1,65 @@
+name: Bug report
+description: Report a problem with KnowledgeAtlas or its optional ctxAtlas connection.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve KnowledgeAtlas. Search existing issues first.
+        This report is public: remove secrets, private URLs, sensitive tags, and personal information.
+        Do not upload your full atlas backup or browser profile.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Page capture / popup
+        - Saved links / tags / search
+        - Topic graph / connections
+        - Export / import
+        - Appearance / accessibility
+        - ctxAtlas connector
+        - Atlas MCP
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: KnowledgeAtlas version
+      placeholder: "For example: 0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, version, and operating system
+      description: For connector/MCP problems, also include ctxAtlas and AI client versions.
+      placeholder: "For example: Chrome on Windows 11; unpacked installation"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Use a small example with non-sensitive URLs and tags.
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include sanitized error messages or helpful screenshots.
+    validations:
+      required: true
